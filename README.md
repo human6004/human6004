@@ -36,17 +36,6 @@ My projects span web applications and applied machine learning. I’m currently 
 
 </details>
 
-## GitHub Activity
-
-<a href="https://github.com/human6004#js-contribution-activity">
-  <picture>
-    <source media="(max-width: 580px)" srcset="./assets/stats/activity-mobile.svg">
-    <img src="./assets/stats/activity.svg" width="550" alt="GitHub activity: 535 contributions in the past year and 25 public repositories">
-  </picture>
-</a>
-
-<sub>GitHub snapshot · Dec 9, 2026</sub>
-
 ## Connect with Me
 
 [GitHub · @human6004](https://github.com/human6004) · [LinkedIn](https://www.linkedin.com/in/nh%C3%A2n-hi%E1%BA%BFu-06a763346/) · [Facebook](https://www.facebook.com/letran.hieunhan/) · [Browse repositories](https://github.com/human6004?tab=repositories)
