@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 182" width="880" height="182" role="img" aria-labelledby="title">
+  <title id="title">Lê Trần Hiếu Nhân — Applied AI and knowledge graphs</title>
+  <rect width="880" height="182" rx="8" fill="#e6f3ef"/>
+  <g transform="translate(614 10)" fill="none" stroke="#8bb2a8" stroke-width="1.5">
+    <path d="M0 104 55 65 119 104 184 51 237 89 279 66 M55 65 116 9 184 51 224 6 M0 104 33 161 119 104 170 159 222 126 237 89 M116 9 76 -2 M184 51 222 126"/>
+    <path d="M0 104 55 65 119 104 184 51" stroke="#246e5f" stroke-width="3"/>
+    <g fill="#246e5f" stroke="#e6f3ef" stroke-width="3">
+      <circle cx="55" cy="65" r="7"/><circle cx="119" cy="104" r="8"/><circle cx="184" cy="51" r="7"/>
+    </g>
+    <g fill="#739e91" stroke="none">
+      <circle cx="0" cy="104" r="3"/><circle cx="116" cy="9" r="4"/><circle cx="33" cy="161" r="4"/>
+      <circle cx="170" cy="159" r="4"/><circle cx="222" cy="126" r="4"/>
+    </g>
+  </g>
+  <text x="36" y="59" fill="#265f54" font-family="Consolas, monospace" font-size="22">APPLIED AI / KNOWLEDGE GRAPHS</text>
+  <text x="34" y="132" fill="#123b37" font-family="Segoe UI, Arial, sans-serif" font-size="60" font-weight="600" letter-spacing="-1.6">Lê Trần Hiếu Nhân</text>
+</svg>
