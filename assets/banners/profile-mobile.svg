@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 370 118" width="370" height="118">
+  <title>Lê Trần Hiếu Nhân · Software Engineering Student · Career direction: AI Engineering</title>
+  <style>
+    text{font-family:"Segoe UI",Arial,sans-serif;}.surface{fill:#edf4fc}.name{fill:#173252;font-family:"Times New Roman",serif;letter-spacing:-.04em}.role{fill:#3c5673;font-size:15px;font-weight:600}.highlight{fill:#245c9f;font-size:14px;font-weight:600}.mark{fill:#4a7fb7}
+    @media(prefers-color-scheme:dark){.surface{fill:#142740}.name{fill:#edf4ff}.role{fill:#c2d4eb}.highlight{fill:#a5caff}.mark{fill:#689be2}}
+  </style>
+  <path class="surface" d="M0 0h370v118H0z"/>
+  <rect class="mark" x="0" y="0" width="4" height="118"/>
+  <text class="name" x="22" y="43" font-size="34">Lê Trần Hiếu Nhân</text>
+  <text class="role" x="22" y="70">Software Engineering Student</text>
+  <text class="highlight" x="22" y="101">Career direction · AI Engineering</text>
+</svg>
