@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="147" viewBox="0 0 860 147">
+  <title>Lê Trần Hiếu Nhân — Software Engineering Student</title>
+  <style>
+    .background{fill:#17335b}.headline,.role,.school{fill:#f5f9ff}.info{fill:#d2dff4}.accent{fill:#a8d0ff}.rule{stroke:#557499}.headline{font-family:"Times New Roman",serif;letter-spacing:-.04em}.strong{font-weight:600}text{font-family:"Segoe UI",Arial,sans-serif}
+    @media(prefers-color-scheme:dark){.background{fill:#102749}.headline,.role,.school{fill:#f4f8ff}.info{fill:#cadaef}.accent{fill:#a9d3ff}.rule{stroke:#4d6b91}}
+  </style>
+  <rect width="860" height="147" class="background"/>
+  <text x="31" y="76" font-size="58" class="headline">Lê Trần Hiếu Nhân</text>
+  <text x="33" y="108" font-size="16" class="role strong">Software Engineering Student</text>
+  <path d="M586 39v71" class="rule" fill="none"/>
+  <text x="605" y="58" font-size="14" class="school">Can Tho University</text>
+  <text x="605" y="77" font-size="13" class="info">Expected graduation 2027</text>
+  <text x="605" y="97" font-size="13" class="accent strong">Career direction · AI Engineering</text>
+</svg>
